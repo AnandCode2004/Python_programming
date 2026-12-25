@@ -1,0 +1,12 @@
+import platform
+
+print("Processor : ",platform.processor())
+print("Architecture : ",platform.machine())
+
+
+
+def main():
+    pass
+
+if __name__ == "__main__":
+    main()
