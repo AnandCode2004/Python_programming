@@ -1,6 +1,5 @@
 import time
 
-
 def SumEven(No):
     Sum = 0
 
@@ -14,14 +13,14 @@ def SumOdd(No):
 
     for i in range(1,No,2):
         Sum = Sum + i
-        
+          
     print("Sum of odd elements : ",Sum)
 
 def main():
-    start_time = time.perf_counter
+    start_time = time.perf_counter()
     SumEven(100000000)
     SumOdd(100000000)
-    end_time = time.perf_counter
+    end_time = time.perf_counter()
 
     print(f"Time rquired : {end_time-start_time:.4f} ")
     
